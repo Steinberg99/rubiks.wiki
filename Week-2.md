@@ -112,6 +112,8 @@ Het tekenen van een enkele kubus bleek een grotere uitdaging te zijn dan ik init
 
 Deze week heb ik de ware kracht van CSS properties ontdekt. Ik dacht initieel dat ik elke individuele kubus een eigen transform mee moest geven. Dit bleek echter met een enkele transform mogelijk te zijn.
 
+Ook heb de kracht van de `:has` pseudo-class ontdekt. Voor dit vak was ik er niet van op de hoogte dat het uitwerken van deze interacties mogelijk was met enkel CSS.
+
 # Bronnen
 
 Deze week heb ik gebruik gemaakt van de volgende bronnen:
