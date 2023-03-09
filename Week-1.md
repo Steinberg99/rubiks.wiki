@@ -10,6 +10,10 @@ Ik wil graag de limiet van de transform property onderzoeken in een driedimensio
 
 Ook wil ik graag gaan experimenteren met de `:has` pseudo-class. Ik kijk er naar uit om deze property te gebruiken om met behulp van CSS interacties in mijn project te verwerken.
 
+# Waar liggen de grootste uitdagingen?
+
+Ik vermoed dat het tekenen en vervolgens roteren van de kubus de grootste uitdaging zal zijn.
+
 # Breakdown schets
 
 Om mijn initiële idee uit te werken heb ik de volgende simpele breakdown schets gemaakt. Ik wil de kubus opbouwen uit meerdere kleinere kubussen. Deze bestaan vervolgens uit zes zijden. Hiervoor wil ik `span` elementen gebruiken.
