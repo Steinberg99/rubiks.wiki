@@ -120,4 +120,5 @@ Deze week heb ik gebruik gemaakt van de volgende bronnen:
 
 - [3dtransforms](https://3dtransforms.desandro.com/cube)
 - [Een voorbeeld van een werkende Rubiks kubus](https://github.com/ondras/rubik)
+- [:has pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
 - Sanne
